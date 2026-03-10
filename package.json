@@ -19,6 +19,10 @@
     "memory",
     "retrieval"
   ],
+  "scripts": {
+    "check": "node --check index.ts",
+    "pack:plugin": "npm pack"
+  },
   "files": [
     "index.ts",
     "openclaw.plugin.json",

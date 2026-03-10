@@ -73,6 +73,26 @@ So public distribution works in three ways:
 - download a release tarball and install it locally
 - publish the same package to npm for one-command registry install
 
+## Build Release Tarball
+
+Build a clean distributable archive:
+
+```bash
+npm pack
+```
+
+This produces:
+
+```bash
+openclaw-rag-memory-layer-0.1.0.tgz
+```
+
+That archive can be attached to a GitHub release and installed with:
+
+```bash
+openclaw plugins install ./openclaw-rag-memory-layer-0.1.0.tgz
+```
+
 ## Safety
 
 This repository contains only the plugin base:
@@ -101,3 +121,5 @@ install it with:
 ```bash
 openclaw plugins install openclaw-rag-memory-layer
 ```
+
+See [RELEASE.md](./RELEASE.md) for the release and publish flow.
